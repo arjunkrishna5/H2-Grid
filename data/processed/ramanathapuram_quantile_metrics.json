@@ -1,0 +1,21 @@
+{
+  "hub_id": "ramanathapuram",
+  "model_type": "LightGBM Quantile Regression (P10/P50/P90 Pinball Loss)",
+  "r2_p50_overall": 0.9934,
+  "rmse_p50_overall": 23.38,
+  "mae_p50_overall": 8.75,
+  "r2_p50_daytime": 0.9755,
+  "rmse_p50_daytime": 42.77,
+  "mae_p50_daytime": 29.27,
+  "picp_overall_pct": 92.31,
+  "picp_daytime_pct": 74.28,
+  "mean_width_daytime_wm2": 95.29,
+  "pinball_p10": 2.31,
+  "pinball_p50": 4.37,
+  "pinball_p90": 2.06,
+  "mean_pinball_loss": 2.92,
+  "train_time_sec": 3.15,
+  "eval_time_sec": 0.07,
+  "test_hours": 8760,
+  "daytime_hours": 2617
+}

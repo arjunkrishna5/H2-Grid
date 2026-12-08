@@ -1,0 +1,21 @@
+{
+  "hub_id": "bhadla",
+  "model_type": "LightGBM Quantile Regression (P10/P50/P90 Pinball Loss)",
+  "r2_p50_overall": 0.9953,
+  "rmse_p50_overall": 19.89,
+  "mae_p50_overall": 6.07,
+  "r2_p50_daytime": 0.9847,
+  "rmse_p50_daytime": 35.7,
+  "mae_p50_daytime": 19.54,
+  "picp_overall_pct": 92.56,
+  "picp_daytime_pct": 76.51,
+  "mean_width_daytime_wm2": 67.36,
+  "pinball_p10": 1.93,
+  "pinball_p50": 3.04,
+  "pinball_p90": 1.58,
+  "mean_pinball_loss": 2.18,
+  "train_time_sec": 3.9,
+  "eval_time_sec": 0.11,
+  "test_hours": 8760,
+  "daytime_hours": 2720
+}

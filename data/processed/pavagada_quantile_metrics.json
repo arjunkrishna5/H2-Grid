@@ -1,0 +1,21 @@
+{
+  "hub_id": "pavagada",
+  "model_type": "LightGBM Quantile Regression (P10/P50/P90 Pinball Loss)",
+  "r2_p50_overall": 0.9943,
+  "rmse_p50_overall": 22.08,
+  "mae_p50_overall": 7.85,
+  "r2_p50_daytime": 0.9803,
+  "rmse_p50_daytime": 39.78,
+  "mae_p50_daytime": 25.48,
+  "picp_overall_pct": 92.2,
+  "picp_daytime_pct": 74.85,
+  "mean_width_daytime_wm2": 88.11,
+  "pinball_p10": 2.34,
+  "pinball_p50": 3.93,
+  "pinball_p90": 1.97,
+  "mean_pinball_loss": 2.75,
+  "train_time_sec": 3.06,
+  "eval_time_sec": 0.07,
+  "test_hours": 8760,
+  "daytime_hours": 2700
+}
