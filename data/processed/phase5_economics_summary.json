@@ -1,0 +1,804 @@
+{
+  "benchmarks": {
+    "current_india_bid_inr_kg": 397.0,
+    "govt_2030_target_inr_kg": [
+      129.0,
+      172.0
+    ],
+    "orf_2030_estimate_inr_kg": [
+      258.0,
+      322.5
+    ],
+    "grey_h2_co2_kg_per_kg_h2": 10.0
+  },
+  "usd_to_inr": 86.0,
+  "n_iterations": 1500,
+  "hybrid_open_access_55pct_cf": {
+    "bhadla": {
+      "hub_id": "bhadla",
+      "state_name": "Rajasthan",
+      "discom_region": "JVVNL / RVPNL Open-Access",
+      "operation_mode": "Hybrid Solar + Open-Access RE",
+      "n_iterations": 1500,
+      "target_utilization_cf": 0.55,
+      "h2_p50_tonnes_yr": 830.69,
+      "solar_share_pct": 24.1,
+      "lcoh_p10_inr_kg": 314.94,
+      "lcoh_p50_inr_kg": 334.36,
+      "lcoh_p90_inr_kg": 354.6,
+      "lcoh_mean_inr_kg": 334.45,
+      "lcoh_std_inr_kg": 15.46,
+      "lcoh_p50_usd_kg": 3.89,
+      "prob_beat_current_bid_pct": 100.0,
+      "prob_reach_orf_2030_pct": 22.0,
+      "co2_avoided_p50_tonnes_yr": 8306.9,
+      "cost_breakdown_p50_inr_kg": {
+        "capex_inr_kg": 130.54,
+        "om_inr_kg": 33.11,
+        "grid_power_inr_kg": 168.49,
+        "water_inr_kg": 1.8
+      },
+      "sensitivity_drivers": [
+        {
+          "parameter": "Electrolyzer CAPEX ($/kW)",
+          "spearman_rho": 0.782,
+          "variance_share_pct": 65.1,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Open-Access Electricity Tariff (INR/kWh)",
+          "spearman_rho": 0.388,
+          "variance_share_pct": 16.0,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Discount Rate (WACC %)",
+          "spearman_rho": 0.378,
+          "variance_share_pct": 15.2,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Solar PV CAPEX (INR/kW)",
+          "spearman_rho": 0.166,
+          "variance_share_pct": 2.9,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Solar H2 Weather Yield (P10-P90)",
+          "spearman_rho": -0.086,
+          "variance_share_pct": 0.8,
+          "direction": "Lowers Cost"
+        },
+        {
+          "parameter": "Industrial Water Tariff (INR/L)",
+          "spearman_rho": -0.012,
+          "variance_share_pct": 0.0,
+          "direction": "Lowers Cost"
+        }
+      ],
+      "histogram_bins": [
+        286.0,
+        292.7,
+        299.4,
+        306.2,
+        312.9,
+        319.6,
+        326.4,
+        333.1,
+        339.8,
+        346.6,
+        353.3,
+        360.0,
+        366.8,
+        373.5,
+        380.2,
+        387.0
+      ],
+      "histogram_counts": [
+        5,
+        18,
+        29,
+        63,
+        147,
+        185,
+        257,
+        258,
+        209,
+        158,
+        99,
+        42,
+        25,
+        3,
+        2
+      ]
+    },
+    "pavagada": {
+      "hub_id": "pavagada",
+      "state_name": "Karnataka",
+      "discom_region": "BESCOM / KERC Open-Access",
+      "operation_mode": "Hybrid Solar + Open-Access RE",
+      "n_iterations": 1500,
+      "target_utilization_cf": 0.55,
+      "h2_p50_tonnes_yr": 830.69,
+      "solar_share_pct": 24.5,
+      "lcoh_p10_inr_kg": 323.88,
+      "lcoh_p50_inr_kg": 343.89,
+      "lcoh_p90_inr_kg": 364.59,
+      "lcoh_mean_inr_kg": 344.14,
+      "lcoh_std_inr_kg": 15.9,
+      "lcoh_p50_usd_kg": 4.0,
+      "prob_beat_current_bid_pct": 99.9,
+      "prob_reach_orf_2030_pct": 8.4,
+      "co2_avoided_p50_tonnes_yr": 8306.9,
+      "cost_breakdown_p50_inr_kg": {
+        "capex_inr_kg": 130.54,
+        "om_inr_kg": 33.11,
+        "grid_power_inr_kg": 178.68,
+        "water_inr_kg": 1.39
+      },
+      "sensitivity_drivers": [
+        {
+          "parameter": "Electrolyzer CAPEX ($/kW)",
+          "spearman_rho": 0.76,
+          "variance_share_pct": 61.6,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Open-Access Electricity Tariff (INR/kWh)",
+          "spearman_rho": 0.432,
+          "variance_share_pct": 19.9,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Discount Rate (WACC %)",
+          "spearman_rho": 0.367,
+          "variance_share_pct": 14.4,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Solar PV CAPEX (INR/kW)",
+          "spearman_rho": 0.16,
+          "variance_share_pct": 2.7,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Solar H2 Weather Yield (P10-P90)",
+          "spearman_rho": -0.118,
+          "variance_share_pct": 1.5,
+          "direction": "Lowers Cost"
+        },
+        {
+          "parameter": "Industrial Water Tariff (INR/L)",
+          "spearman_rho": -0.011,
+          "variance_share_pct": 0.0,
+          "direction": "Lowers Cost"
+        }
+      ],
+      "histogram_bins": [
+        293.9,
+        300.8,
+        307.7,
+        314.6,
+        321.5,
+        328.4,
+        335.3,
+        342.2,
+        349.1,
+        356.0,
+        362.8,
+        369.7,
+        376.6,
+        383.5,
+        390.4,
+        397.3
+      ],
+      "histogram_counts": [
+        4,
+        13,
+        34,
+        58,
+        135,
+        189,
+        243,
+        263,
+        210,
+        171,
+        100,
+        46,
+        29,
+        3,
+        2
+      ]
+    },
+    "ramanathapuram": {
+      "hub_id": "ramanathapuram",
+      "state_name": "Tamil Nadu",
+      "discom_region": "TANGEDCO / TNERC Open-Access",
+      "operation_mode": "Hybrid Solar + Open-Access RE",
+      "n_iterations": 1500,
+      "target_utilization_cf": 0.55,
+      "h2_p50_tonnes_yr": 830.69,
+      "solar_share_pct": 24.0,
+      "lcoh_p10_inr_kg": 330.02,
+      "lcoh_p50_inr_kg": 350.42,
+      "lcoh_p90_inr_kg": 371.56,
+      "lcoh_mean_inr_kg": 350.74,
+      "lcoh_std_inr_kg": 16.17,
+      "lcoh_p50_usd_kg": 4.07,
+      "prob_beat_current_bid_pct": 99.9,
+      "prob_reach_orf_2030_pct": 4.3,
+      "co2_avoided_p50_tonnes_yr": 8306.9,
+      "cost_breakdown_p50_inr_kg": {
+        "capex_inr_kg": 130.54,
+        "om_inr_kg": 33.11,
+        "grid_power_inr_kg": 184.94,
+        "water_inr_kg": 1.65
+      },
+      "sensitivity_drivers": [
+        {
+          "parameter": "Electrolyzer CAPEX ($/kW)",
+          "spearman_rho": 0.747,
+          "variance_share_pct": 59.5,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Open-Access Electricity Tariff (INR/kWh)",
+          "spearman_rho": 0.457,
+          "variance_share_pct": 22.3,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Discount Rate (WACC %)",
+          "spearman_rho": 0.361,
+          "variance_share_pct": 13.9,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Solar PV CAPEX (INR/kW)",
+          "spearman_rho": 0.157,
+          "variance_share_pct": 2.6,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Solar H2 Weather Yield (P10-P90)",
+          "spearman_rho": -0.126,
+          "variance_share_pct": 1.7,
+          "direction": "Lowers Cost"
+        },
+        {
+          "parameter": "Industrial Water Tariff (INR/L)",
+          "spearman_rho": -0.008,
+          "variance_share_pct": 0.0,
+          "direction": "Lowers Cost"
+        }
+      ],
+      "histogram_bins": [
+        299.9,
+        306.8,
+        313.8,
+        320.8,
+        327.8,
+        334.8,
+        341.7,
+        348.7,
+        355.7,
+        362.7,
+        369.6,
+        376.6,
+        383.6,
+        390.6,
+        397.5,
+        404.5
+      ],
+      "histogram_counts": [
+        4,
+        13,
+        34,
+        61,
+        131,
+        195,
+        238,
+        258,
+        215,
+        171,
+        99,
+        46,
+        29,
+        4,
+        2
+      ]
+    },
+    "palakkad": {
+      "hub_id": "palakkad",
+      "state_name": "Kerala",
+      "discom_region": "KSEBL / KSERC Open-Access",
+      "operation_mode": "Hybrid Solar + Open-Access RE",
+      "n_iterations": 1500,
+      "target_utilization_cf": 0.55,
+      "h2_p50_tonnes_yr": 830.69,
+      "solar_share_pct": 23.6,
+      "lcoh_p10_inr_kg": 345.57,
+      "lcoh_p50_inr_kg": 366.31,
+      "lcoh_p90_inr_kg": 387.43,
+      "lcoh_mean_inr_kg": 366.53,
+      "lcoh_std_inr_kg": 16.38,
+      "lcoh_p50_usd_kg": 4.26,
+      "prob_beat_current_bid_pct": 96.5,
+      "prob_reach_orf_2030_pct": 0.3,
+      "co2_avoided_p50_tonnes_yr": 8306.9,
+      "cost_breakdown_p50_inr_kg": {
+        "capex_inr_kg": 130.54,
+        "om_inr_kg": 33.11,
+        "grid_power_inr_kg": 201.7,
+        "water_inr_kg": 1.05
+      },
+      "sensitivity_drivers": [
+        {
+          "parameter": "Electrolyzer CAPEX ($/kW)",
+          "spearman_rho": 0.736,
+          "variance_share_pct": 57.8,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Open-Access Electricity Tariff (INR/kWh)",
+          "spearman_rho": 0.48,
+          "variance_share_pct": 24.6,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Discount Rate (WACC %)",
+          "spearman_rho": 0.357,
+          "variance_share_pct": 13.6,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Solar PV CAPEX (INR/kW)",
+          "spearman_rho": 0.154,
+          "variance_share_pct": 2.5,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Solar H2 Weather Yield (P10-P90)",
+          "spearman_rho": -0.116,
+          "variance_share_pct": 1.4,
+          "direction": "Lowers Cost"
+        },
+        {
+          "parameter": "Industrial Water Tariff (INR/L)",
+          "spearman_rho": -0.01,
+          "variance_share_pct": 0.0,
+          "direction": "Lowers Cost"
+        }
+      ],
+      "histogram_bins": [
+        313.8,
+        320.9,
+        328.1,
+        335.2,
+        342.3,
+        349.5,
+        356.6,
+        363.7,
+        370.8,
+        378.0,
+        385.1,
+        392.2,
+        399.3,
+        406.5,
+        413.6,
+        420.7
+      ],
+      "histogram_counts": [
+        4,
+        14,
+        25,
+        57,
+        122,
+        182,
+        245,
+        257,
+        227,
+        174,
+        105,
+        51,
+        31,
+        4,
+        2
+      ]
+    }
+  },
+  "dedicated_solar_only": {
+    "bhadla": {
+      "hub_id": "bhadla",
+      "state_name": "Rajasthan",
+      "discom_region": "JVVNL / RVPNL Open-Access",
+      "operation_mode": "Dedicated Off-Grid Solar-Only",
+      "n_iterations": 1500,
+      "target_utilization_cf": 0.0,
+      "h2_p50_tonnes_yr": 199.96,
+      "solar_share_pct": 100.0,
+      "lcoh_p10_inr_kg": 605.02,
+      "lcoh_p50_inr_kg": 681.04,
+      "lcoh_p90_inr_kg": 763.62,
+      "lcoh_mean_inr_kg": 682.56,
+      "lcoh_std_inr_kg": 60.79,
+      "lcoh_p50_usd_kg": 7.92,
+      "prob_beat_current_bid_pct": 0.0,
+      "prob_reach_orf_2030_pct": 0.0,
+      "co2_avoided_p50_tonnes_yr": 1999.6,
+      "cost_breakdown_p50_inr_kg": {
+        "capex_inr_kg": 541.63,
+        "om_inr_kg": 137.56,
+        "grid_power_inr_kg": 0.0,
+        "water_inr_kg": 1.8
+      },
+      "sensitivity_drivers": [
+        {
+          "parameter": "Electrolyzer CAPEX ($/kW)",
+          "spearman_rho": 0.832,
+          "variance_share_pct": 73.0,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Discount Rate (WACC %)",
+          "spearman_rho": 0.378,
+          "variance_share_pct": 15.0,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Solar H2 Weather Yield (P10-P90)",
+          "spearman_rho": -0.278,
+          "variance_share_pct": 8.1,
+          "direction": "Lowers Cost"
+        },
+        {
+          "parameter": "Solar PV CAPEX (INR/kW)",
+          "spearman_rho": 0.185,
+          "variance_share_pct": 3.6,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Industrial Water Tariff (INR/L)",
+          "spearman_rho": -0.041,
+          "variance_share_pct": 0.2,
+          "direction": "Lowers Cost"
+        },
+        {
+          "parameter": "Open-Access Electricity Tariff (INR/kWh)",
+          "spearman_rho": -0.011,
+          "variance_share_pct": 0.0,
+          "direction": "Lowers Cost"
+        }
+      ],
+      "histogram_bins": [
+        513.2,
+        536.7,
+        560.1,
+        583.6,
+        607.1,
+        630.5,
+        654.0,
+        677.4,
+        700.9,
+        724.3,
+        747.8,
+        771.2,
+        794.7,
+        818.1,
+        841.6,
+        865.1
+      ],
+      "histogram_counts": [
+        6,
+        21,
+        48,
+        83,
+        152,
+        186,
+        223,
+        208,
+        197,
+        150,
+        109,
+        67,
+        29,
+        14,
+        7
+      ]
+    },
+    "pavagada": {
+      "hub_id": "pavagada",
+      "state_name": "Karnataka",
+      "discom_region": "BESCOM / KERC Open-Access",
+      "operation_mode": "Dedicated Off-Grid Solar-Only",
+      "n_iterations": 1500,
+      "target_utilization_cf": 0.0,
+      "h2_p50_tonnes_yr": 203.51,
+      "solar_share_pct": 100.0,
+      "lcoh_p10_inr_kg": 594.34,
+      "lcoh_p50_inr_kg": 670.82,
+      "lcoh_p90_inr_kg": 753.81,
+      "lcoh_mean_inr_kg": 671.84,
+      "lcoh_std_inr_kg": 61.67,
+      "lcoh_p50_usd_kg": 7.8,
+      "prob_beat_current_bid_pct": 0.0,
+      "prob_reach_orf_2030_pct": 0.0,
+      "co2_avoided_p50_tonnes_yr": 2035.1,
+      "cost_breakdown_p50_inr_kg": {
+        "capex_inr_kg": 532.79,
+        "om_inr_kg": 135.58,
+        "grid_power_inr_kg": 0.0,
+        "water_inr_kg": 1.39
+      },
+      "sensitivity_drivers": [
+        {
+          "parameter": "Electrolyzer CAPEX ($/kW)",
+          "spearman_rho": 0.809,
+          "variance_share_pct": 69.1,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Discount Rate (WACC %)",
+          "spearman_rho": 0.363,
+          "variance_share_pct": 13.9,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Solar H2 Weather Yield (P10-P90)",
+          "spearman_rho": -0.356,
+          "variance_share_pct": 13.4,
+          "direction": "Lowers Cost"
+        },
+        {
+          "parameter": "Solar PV CAPEX (INR/kW)",
+          "spearman_rho": 0.18,
+          "variance_share_pct": 3.4,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Industrial Water Tariff (INR/L)",
+          "spearman_rho": -0.039,
+          "variance_share_pct": 0.2,
+          "direction": "Lowers Cost"
+        },
+        {
+          "parameter": "Open-Access Electricity Tariff (INR/kWh)",
+          "spearman_rho": -0.012,
+          "variance_share_pct": 0.0,
+          "direction": "Lowers Cost"
+        }
+      ],
+      "histogram_bins": [
+        502.4,
+        526.6,
+        550.8,
+        575.0,
+        599.2,
+        623.4,
+        647.6,
+        671.7,
+        695.9,
+        720.1,
+        744.3,
+        768.5,
+        792.7,
+        816.9,
+        841.0,
+        865.2
+      ],
+      "histogram_counts": [
+        7,
+        25,
+        53,
+        94,
+        158,
+        214,
+        202,
+        231,
+        187,
+        137,
+        96,
+        55,
+        23,
+        14,
+        4
+      ]
+    },
+    "ramanathapuram": {
+      "hub_id": "ramanathapuram",
+      "state_name": "Tamil Nadu",
+      "discom_region": "TANGEDCO / TNERC Open-Access",
+      "operation_mode": "Dedicated Off-Grid Solar-Only",
+      "n_iterations": 1500,
+      "target_utilization_cf": 0.0,
+      "h2_p50_tonnes_yr": 199.04,
+      "solar_share_pct": 100.0,
+      "lcoh_p10_inr_kg": 606.4,
+      "lcoh_p50_inr_kg": 685.41,
+      "lcoh_p90_inr_kg": 771.24,
+      "lcoh_mean_inr_kg": 686.56,
+      "lcoh_std_inr_kg": 63.77,
+      "lcoh_p50_usd_kg": 7.97,
+      "prob_beat_current_bid_pct": 0.0,
+      "prob_reach_orf_2030_pct": 0.0,
+      "co2_avoided_p50_tonnes_yr": 1990.4,
+      "cost_breakdown_p50_inr_kg": {
+        "capex_inr_kg": 544.19,
+        "om_inr_kg": 138.34,
+        "grid_power_inr_kg": 0.0,
+        "water_inr_kg": 1.65
+      },
+      "sensitivity_drivers": [
+        {
+          "parameter": "Electrolyzer CAPEX ($/kW)",
+          "spearman_rho": 0.799,
+          "variance_share_pct": 67.5,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Solar H2 Weather Yield (P10-P90)",
+          "spearman_rho": -0.384,
+          "variance_share_pct": 15.6,
+          "direction": "Lowers Cost"
+        },
+        {
+          "parameter": "Discount Rate (WACC %)",
+          "spearman_rho": 0.357,
+          "variance_share_pct": 13.4,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Solar PV CAPEX (INR/kW)",
+          "spearman_rho": 0.177,
+          "variance_share_pct": 3.3,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Industrial Water Tariff (INR/L)",
+          "spearman_rho": -0.039,
+          "variance_share_pct": 0.2,
+          "direction": "Lowers Cost"
+        },
+        {
+          "parameter": "Open-Access Electricity Tariff (INR/kWh)",
+          "spearman_rho": -0.012,
+          "variance_share_pct": 0.0,
+          "direction": "Lowers Cost"
+        }
+      ],
+      "histogram_bins": [
+        512.9,
+        537.9,
+        562.9,
+        587.9,
+        613.0,
+        638.0,
+        663.0,
+        688.1,
+        713.1,
+        738.1,
+        763.1,
+        788.2,
+        813.2,
+        838.2,
+        863.3,
+        888.3
+      ],
+      "histogram_counts": [
+        8,
+        25,
+        55,
+        98,
+        160,
+        222,
+        201,
+        232,
+        182,
+        129,
+        100,
+        51,
+        21,
+        13,
+        3
+      ]
+    },
+    "palakkad": {
+      "hub_id": "palakkad",
+      "state_name": "Kerala",
+      "discom_region": "KSEBL / KSERC Open-Access",
+      "operation_mode": "Dedicated Off-Grid Solar-Only",
+      "n_iterations": 1500,
+      "target_utilization_cf": 0.0,
+      "h2_p50_tonnes_yr": 196.06,
+      "solar_share_pct": 100.0,
+      "lcoh_p10_inr_kg": 616.3,
+      "lcoh_p50_inr_kg": 695.08,
+      "lcoh_p90_inr_kg": 781.89,
+      "lcoh_mean_inr_kg": 696.43,
+      "lcoh_std_inr_kg": 63.54,
+      "lcoh_p50_usd_kg": 8.08,
+      "prob_beat_current_bid_pct": 0.0,
+      "prob_reach_orf_2030_pct": 0.0,
+      "co2_avoided_p50_tonnes_yr": 1960.6,
+      "cost_breakdown_p50_inr_kg": {
+        "capex_inr_kg": 552.38,
+        "om_inr_kg": 140.64,
+        "grid_power_inr_kg": 0.0,
+        "water_inr_kg": 1.05
+      },
+      "sensitivity_drivers": [
+        {
+          "parameter": "Electrolyzer CAPEX ($/kW)",
+          "spearman_rho": 0.814,
+          "variance_share_pct": 69.9,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Discount Rate (WACC %)",
+          "spearman_rho": 0.366,
+          "variance_share_pct": 14.1,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Solar H2 Weather Yield (P10-P90)",
+          "spearman_rho": -0.341,
+          "variance_share_pct": 12.3,
+          "direction": "Lowers Cost"
+        },
+        {
+          "parameter": "Solar PV CAPEX (INR/kW)",
+          "spearman_rho": 0.181,
+          "variance_share_pct": 3.4,
+          "direction": "Increases Cost"
+        },
+        {
+          "parameter": "Industrial Water Tariff (INR/L)",
+          "spearman_rho": -0.041,
+          "variance_share_pct": 0.2,
+          "direction": "Lowers Cost"
+        },
+        {
+          "parameter": "Open-Access Electricity Tariff (INR/kWh)",
+          "spearman_rho": -0.012,
+          "variance_share_pct": 0.0,
+          "direction": "Lowers Cost"
+        }
+      ],
+      "histogram_bins": [
+        521.4,
+        546.1,
+        570.9,
+        595.6,
+        620.4,
+        645.1,
+        669.9,
+        694.6,
+        719.4,
+        744.2,
+        768.9,
+        793.7,
+        818.4,
+        843.2,
+        867.9,
+        892.7
+      ],
+      "histogram_counts": [
+        7,
+        24,
+        49,
+        94,
+        151,
+        207,
+        217,
+        213,
+        198,
+        131,
+        106,
+        58,
+        26,
+        14,
+        5
+      ]
+    }
+  }
+}
